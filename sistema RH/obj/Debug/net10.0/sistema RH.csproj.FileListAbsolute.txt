@@ -1,0 +1,4 @@
+C:\Users\JR\Documents\sistema RH\sistema RH\obj\Debug\net10.0\sistema RH.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JR\Documents\sistema RH\sistema RH\obj\Debug\net10.0\sistema RH.AssemblyInfoInputs.cache
+C:\Users\JR\Documents\sistema RH\sistema RH\obj\Debug\net10.0\sistema RH.AssemblyInfo.cs
+C:\Users\JR\Documents\sistema RH\sistema RH\obj\Debug\net10.0\sistema RH.csproj.CoreCompileInputs.cache
